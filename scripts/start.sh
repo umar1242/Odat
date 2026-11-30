@@ -1,4 +1,4 @@
-#!/data/data/com.termux/files/usr/bin/bash
+#!/usr/bin/env bash
 # Запуск Odat + Cloudflare Tunnel в Termux. Логи: ~/odat/logs/
 cd "$(dirname "$0")/.." || exit 1
 mkdir -p logs
