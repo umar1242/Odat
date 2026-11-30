@@ -1,0 +1,16 @@
+{
+  "name": "odat",
+  "version": "0.1.0",
+  "description": "Telegram-бот + Mini App для трекинга привычек с доказательствами",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file=.env --no-warnings=ExperimentalWarning src/index.js"
+  },
+  "dependencies": {
+    "grammy": "^1.48.0"
+  }
+}
